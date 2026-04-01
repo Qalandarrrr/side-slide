@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    /* background: linear-gradient(135deg, #6a5af9, #d66efd); */
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+
+    max-width: 900px;
+}
+
+.card {
+    background: white;
+
+    padding: 30px 60px;
+    margin: 0;
+    border-radius: 5px;
+    margin-top: -250px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.plans {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+
+}
+
+/* .plan {
+    
+    padding:15px;
+    border-radius: 5px;
+    border: none;
+    transition: 0.3s;
+    background-color: aliceblue;
+} */
+
+.plan:hover {
+    transform: translateY(-5px);
+}
+
+/* .plan {
+    border-color: #6a5af9;
+    background: #f5f3ff;
+} */
+
+
+
+.plan button {
+    margin-bottom: 15px;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 15px 20px;
+    margin: 0;
+    border: none;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+.plan button {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.plan button:hover {
+    background: #1112;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: -450px;
+    /* yashirin */
+    width: 450px;
+    height: 100vh;
+    background: #eee;
+    padding: 40px;
+    transition: 0.4s;
+}
+
+/* ochilgan holat */
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar h2 {
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    line-height: 20px;
+}
+
+.btn {
+
+    margin-bottom: 15px;
+    font-weight: 500;
+    font-size: 17px;
+    padding: 15px 20px;
+    margin: 0;
+    border: none;
+    background-color: #1111;
+    border-radius: 2px;
+}
+
+.btn:hover {
+    background: #1112;
+}
+
+/* 📲 PLANSHET */
+@media (max-width: 960px) {
+  .sidebar {
+    width: 240px;
+    left: -240px;
+    padding: 25px;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .card {
+    padding: 30px;
+  }
+}
+
+
+/* 📱 TELEFON */
+@media (max-width: 580px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+    padding: 25px;
+    margin-top: 0;
+  }
+
+  .plans {
+    flex-direction: column; /* 🔥 pastga tushiradi */
+    gap: 10px;
+  }
+
+  .plan button {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .sidebar {
+    width: 100%;
+    left: -100%;
+    padding: 25px 15px;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
